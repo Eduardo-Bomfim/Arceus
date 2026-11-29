@@ -120,6 +120,6 @@ Arceus/
 - **Arthur Andrade Silva**
 - **Eduardo de Andrade do Bomfim Júnior**
 - **Valentin Eduardo Carvalho Bispo dos Santos**
-- **Orientador:** Prof. Daniel Da Silva Lemos Santana — Universidade Salvador (UNIFACS)
+- **Orientador:** Prof. Lucas dos Santos Ferreira — Universidade Salvador (UNIFACS)
 
 - 
